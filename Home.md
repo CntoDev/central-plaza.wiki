@@ -1,1 +1,1 @@
-Welcome to the central-plaza wiki!
+This is a WIP :-)
